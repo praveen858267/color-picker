@@ -1,0 +1,30 @@
+html,body{
+    padding-top: 10%;
+    padding-left:24%;
+}
+.babu{
+    padding:2%;
+}
+.babu1{
+    padding-left:24px;
+}
+.red{
+    background-color: red;
+    cursor: pointer;
+}
+.green{
+    background-color: greenyellow;
+    cursor: pointer;
+}
+.blue{
+    background-color: aqua;
+    cursor: pointer;
+}
+.yellow{
+    background-color: yellow;
+    cursor: pointer;
+}
+.orange{
+    background-color: orange;
+    cursor: pointer;
+}
